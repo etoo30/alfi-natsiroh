@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "service",
+ "category": "Personal portfolio",
+ "primary": "Contact Alfi",
+ "rounds": 3,
+ "start": "2026-12-08T09:21:35.929Z",
+ "by": "gate.mjs --start"
+}

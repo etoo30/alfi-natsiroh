@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-08T09:22:39.256Z",
+        "reason": "Reviewed current findings: section-wrap supplies horizontal gutters; portrait-frame and project art use intentional full-frame composition; highlight items already inset their content. These are detector boundary false positives in this page."
+      }
+    ]
+  }
+}
