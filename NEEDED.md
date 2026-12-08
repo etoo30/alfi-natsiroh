@@ -12,8 +12,21 @@ Dokumen ini mencatat aset foto yang tersedia, penempatan pada website, serta keb
 | `assets/hibah-mbkm.jpeg` | Pengalaman Sekretaris Program Hibah MBKM Desa Sapen | Terpasang sebagai dokumentasi kelompok program MBKM UNS 2025. |
 | `assets/markerting-administrasi-intern.jpg` | Pengalaman Marketing & Administrative Intern di PT Madubaru PG-PS Madukismo | Terpasang sebagai dokumentasi kunjungan magang. |
 | `assets/pemberdayaan-optimalisasi.jpeg` | Kartu artikel pengabdian masyarakat tentang Desa Sapen | Terpasang sebagai dokumentasi kegiatan pemberdayaan masyarakat. |
+| `assets/Staff-Publikasi.jpeg` | Pengalaman Staff Publikasi, Dekorasi, Dokumentasi pada Follow Up 2022 | Terpasang sebagai dokumentasi kegiatan organisasi. |
+| `assets/KP3K.jpeg` | Pengalaman Staff KP3K pada PINUS 2023 | Terpasang sebagai bukti visual sertifikat pembekalan kegiatan. |
+
+## Dokumen yang sudah dipakai
+
+| File | Penempatan | Status |
+| --- | --- | --- |
+| `doc/CV_Alfi Natsiroh.pdf` | Tombol “Lihat CV” | Dirujuk pada tombol hero dan kontak; dibuka langsung sebagai PDF. |
+| `doc/Supervisor Pemasaran Agribisnis_BNSP_Alfi Natsiroh.pdf` | Sertifikasi Supervisor Agribisnis Bidang Pemasaran | Ditautkan langsung dari kartu sertifikasi agar kedua sisi PDF dapat dilihat. |
+| `assets/sertifikat-kompetisi-Supervisor-Agribisnis-Bidang-Pemasaran.png` | Pratinjau gambar sertifikat BNSP | Ditampilkan pada kartu dan dapat dibuka untuk diperbesar. |
 
 ## Foto pendukung yang tersedia
+
+`assets/profile-icon.png` tersedia, tetapi tidak digunakan pada navbar atau favicon. Identitas keduanya memakai monogram “AN.” sesuai preferensi.
+
 
 | File | Isi foto | Penempatan yang cocok | Catatan sebelum dipasang |
 | --- | --- | --- | --- |

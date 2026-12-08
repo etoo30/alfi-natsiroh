@@ -4,7 +4,7 @@ const portfolioConfig = {
   email: "alfinatsiroh14@gmail.com",
   whatsapp: "+62 895-3979-16619",
   whatsappDisplay: "+62 895-3979-16619",
-  cvFile: "CV_Alfi%20Natsiroh.pdf"
+  cvFile: "doc/CV_Alfi%20Natsiroh.pdf"
 };
 
 const root = document.documentElement;
